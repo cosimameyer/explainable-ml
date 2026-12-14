@@ -33,7 +33,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 2648,
+    "_stars": 2651,
     "_updated": "2025-10-17T13:23:21Z",
     "_license": "NOASSERTION"
   },
@@ -52,7 +52,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 8227,
+    "_stars": 8232,
     "_updated": "2026-01-08T22:38:46Z",
     "_license": "Apache-2.0"
   },
@@ -71,8 +71,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 5729,
-    "_updated": "2026-12-02T18:47:06Z",
+    "_stars": 5734,
+    "_updated": "2026-12-10T16:17:56Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -90,7 +90,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 1490,
+    "_stars": 1491,
     "_updated": "2026-07-15T11:00:33Z",
     "_license": "GPL-3.0"
   },
@@ -109,8 +109,8 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 9611,
-    "_updated": "2026-12-04T12:46:51Z",
+    "_stars": 9622,
+    "_updated": "2026-12-14T15:27:43Z",
     "_license": "Apache-2.0"
   },
   {
@@ -128,7 +128,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 1533,
+    "_stars": 1534,
     "_updated": "2025-07-13T17:34:53Z",
     "_license": "MIT"
   },
@@ -166,7 +166,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 121,
+    "_stars": 122,
     "_updated": "2026-10-06T11:28:33Z",
     "_license": "MIT"
   },
@@ -204,8 +204,8 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 13025,
-    "_updated": "2026-12-05T17:17:41Z",
+    "_stars": 13030,
+    "_updated": "2026-12-13T04:57:30Z",
     "_license": "MIT"
   },
   {
@@ -242,7 +242,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 479,
+    "_stars": 481,
     "_updated": "2026-11-30T12:07:22Z",
     "_license": "Apache-2.0"
   },
@@ -261,8 +261,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 7001,
-    "_updated": "2026-11-23T16:54:32Z",
+    "_stars": 7008,
+    "_updated": "2026-12-14T16:58:05Z",
     "_license": "MIT"
   },
   {
@@ -280,7 +280,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 12180,
+    "_stars": 12179,
     "_updated": "2024-07-25T20:32:21Z",
     "_license": "BSD-2-Clause"
   },
@@ -299,8 +299,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 3677,
-    "_updated": "2026-12-02T23:53:17Z",
+    "_stars": 3679,
+    "_updated": "2026-12-09T20:34:05Z",
     "_license": "Apache-2.0"
   },
   {
@@ -318,7 +318,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 4702,
+    "_stars": 4700,
     "_updated": "2023-02-06T16:41:16Z",
     "_license": "Apache-2.0"
   },
@@ -337,7 +337,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 669,
+    "_stars": 670,
     "_updated": "2025-03-21T11:01:03Z",
     "_license": "Apache-2.0"
   },
@@ -394,7 +394,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 1288,
+    "_stars": 1289,
     "_updated": "2025-03-30T15:42:16Z",
     "_license": "Apache-2.0"
   },
@@ -413,7 +413,7 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1741,
+    "_stars": 1745,
     "_updated": "2026-10-19T16:43:05Z",
     "_license": "MIT"
   },
@@ -451,8 +451,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 20537,
-    "_updated": "2026-12-05T11:14:03Z",
+    "_stars": 20549,
+    "_updated": "2026-12-07T14:31:26Z",
     "_license": "MIT"
   },
   {
@@ -489,8 +489,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 5018,
-    "_updated": "2026-12-02T19:04:52Z",
+    "_stars": 5024,
+    "_updated": "2026-12-14T09:47:01Z",
     "_license": "MIT"
   },
   {
@@ -527,8 +527,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1880,
-    "_updated": "2026-12-03T09:04:39Z",
+    "_stars": 1881,
+    "_updated": "2026-12-09T08:40:00Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -546,7 +546,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 1034,
+    "_stars": 1037,
     "_updated": "2026-12-06T03:14:32Z",
     "_license": "MIT"
   },
@@ -565,8 +565,8 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 25913,
-    "_updated": "2026-12-06T15:14:13Z",
+    "_stars": 25926,
+    "_updated": "2026-12-13T20:36:22Z",
     "_license": "MIT"
   },
   {
@@ -584,8 +584,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 3299,
-    "_updated": "2026-11-27T11:20:45Z",
+    "_stars": 3300,
+    "_updated": "2026-12-11T13:29:39Z",
     "_license": "Apache-2.0"
   },
   {
@@ -603,8 +603,8 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 799,
-    "_updated": "2026-12-04T19:28:19Z",
+    "_stars": 805,
+    "_updated": "2026-12-11T10:31:52Z",
     "_license": "MIT"
   },
   {
@@ -622,8 +622,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 68513,
-    "_updated": "2026-12-07T12:10:22Z",
+    "_stars": 68509,
+    "_updated": "2026-12-14T15:20:18Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -641,8 +641,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 10118,
-    "_updated": "2026-12-06T15:03:30Z",
+    "_stars": 10130,
+    "_updated": "2026-12-14T06:48:19Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -660,8 +660,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 11789,
-    "_updated": "2026-12-07T12:06:42Z",
+    "_stars": 11807,
+    "_updated": "2026-12-14T15:53:07Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -736,8 +736,8 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 4137,
-    "_updated": "2026-12-06T10:51:09Z",
+    "_stars": 4157,
+    "_updated": "2026-12-11T06:23:08Z",
     "_license": "MIT"
   },
   {
@@ -755,7 +755,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1417,
+    "_stars": 1418,
     "_updated": "2023-08-30T22:52:59Z",
     "_license": "Apache-2.0"
   },
@@ -793,8 +793,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 3200,
-    "_updated": "2026-12-07T10:07:31Z",
+    "_stars": 3203,
+    "_updated": "2026-12-14T15:35:47Z",
     "_license": "BSD-2-Clause"
   },
   {
@@ -831,7 +831,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 1029,
+    "_stars": 1032,
     "_updated": "2026-09-21T17:39:50Z",
     "_license": "Apache-2.0"
   }
