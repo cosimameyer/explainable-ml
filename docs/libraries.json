@@ -52,7 +52,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 8235,
+    "_stars": 8237,
     "_updated": "2026-01-08T22:38:46Z",
     "_license": "Apache-2.0"
   },
@@ -71,7 +71,7 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 5737,
+    "_stars": 5736,
     "_updated": "2026-12-17T23:53:35Z",
     "_license": "BSD-3-Clause"
   },
@@ -90,7 +90,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 1492,
+    "_stars": 1495,
     "_updated": "2026-07-15T11:00:33Z",
     "_license": "GPL-3.0"
   },
@@ -109,8 +109,8 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 9633,
-    "_updated": "2026-12-18T12:01:49Z",
+    "_stars": 9642,
+    "_updated": "2026-12-25T13:01:25Z",
     "_license": "Apache-2.0"
   },
   {
@@ -128,7 +128,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 1536,
+    "_stars": 1538,
     "_updated": "2025-07-13T17:34:53Z",
     "_license": "MIT"
   },
@@ -147,7 +147,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 2106,
+    "_stars": 2105,
     "_updated": "2024-08-15T19:08:06Z",
     "_license": "BSD-3-Clause"
   },
@@ -204,7 +204,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 13027,
+    "_stars": 13030,
     "_updated": "2026-12-13T04:57:30Z",
     "_license": "MIT"
   },
@@ -242,7 +242,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 481,
+    "_stars": 479,
     "_updated": "2026-11-30T12:07:22Z",
     "_license": "Apache-2.0"
   },
@@ -261,8 +261,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 7011,
-    "_updated": "2026-12-14T16:58:05Z",
+    "_stars": 7014,
+    "_updated": "2026-12-21T17:01:11Z",
     "_license": "MIT"
   },
   {
@@ -299,7 +299,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 3679,
+    "_stars": 3680,
     "_updated": "2026-12-18T18:19:15Z",
     "_license": "Apache-2.0"
   },
@@ -318,7 +318,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 4699,
+    "_stars": 4698,
     "_updated": "2023-02-06T16:41:16Z",
     "_license": "Apache-2.0"
   },
@@ -337,7 +337,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 670,
+    "_stars": 668,
     "_updated": "2025-03-21T11:01:03Z",
     "_license": "Apache-2.0"
   },
@@ -413,7 +413,7 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1745,
+    "_stars": 1744,
     "_updated": "2026-10-19T16:43:05Z",
     "_license": "MIT"
   },
@@ -451,7 +451,7 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 20566,
+    "_stars": 20574,
     "_updated": "2026-12-07T14:31:26Z",
     "_license": "MIT"
   },
@@ -470,7 +470,7 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 70,
+    "_stars": 71,
     "_updated": "2024-03-27T09:52:18Z",
     "_license": "MIT"
   },
@@ -489,8 +489,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 5036,
-    "_updated": "2026-12-17T20:05:31Z",
+    "_stars": 5038,
+    "_updated": "2026-12-22T15:09:30Z",
     "_license": "MIT"
   },
   {
@@ -527,8 +527,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1882,
-    "_updated": "2026-12-17T11:10:07Z",
+    "_stars": 1885,
+    "_updated": "2026-12-27T20:35:46Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -547,7 +547,7 @@
     "blackbox": true,
     "whitebox": false,
     "_stars": 1042,
-    "_updated": "2026-12-16T12:26:43Z",
+    "_updated": "2026-12-28T02:47:26Z",
     "_license": "MIT"
   },
   {
@@ -565,8 +565,8 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 25938,
-    "_updated": "2026-12-20T15:13:31Z",
+    "_stars": 25956,
+    "_updated": "2026-12-27T15:13:51Z",
     "_license": "MIT"
   },
   {
@@ -584,8 +584,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 3301,
-    "_updated": "2026-12-21T09:14:17Z",
+    "_stars": 3304,
+    "_updated": "2026-12-23T22:07:47Z",
     "_license": "Apache-2.0"
   },
   {
@@ -603,7 +603,7 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 806,
+    "_stars": 809,
     "_updated": "2026-12-11T10:31:52Z",
     "_license": "MIT"
   },
@@ -622,8 +622,8 @@
     "timeseries": false,
     "blackbox": true,
     "whitebox": true,
-    "_stars": 68633,
-    "_updated": "2026-12-20T09:09:05Z",
+    "_stars": 68776,
+    "_updated": "2026-12-24T03:45:37Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -641,8 +641,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 10144,
-    "_updated": "2026-12-20T18:59:31Z",
+    "_stars": 10169,
+    "_updated": "2026-12-28T02:33:03Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -660,8 +660,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 11831,
-    "_updated": "2026-12-21T06:56:56Z",
+    "_stars": 11850,
+    "_updated": "2026-12-28T10:47:25Z",
     "_license": "BSD-3-Clause"
   },
   {
@@ -717,7 +717,7 @@
     "timeseries": true,
     "blackbox": true,
     "whitebox": false,
-    "_stars": 204,
+    "_stars": 205,
     "_updated": "2026-12-04T16:31:06Z",
     "_license": "NOASSERTION"
   },
@@ -736,8 +736,8 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 4183,
-    "_updated": "2026-12-20T05:14:54Z",
+    "_stars": 4208,
+    "_updated": "2026-12-24T00:23:29Z",
     "_license": "MIT"
   },
   {
@@ -793,8 +793,8 @@
     "timeseries": true,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 3208,
-    "_updated": "2026-12-17T16:20:54Z",
+    "_stars": 3210,
+    "_updated": "2026-12-22T05:39:41Z",
     "_license": "BSD-2-Clause"
   },
   {
@@ -812,7 +812,7 @@
     "timeseries": false,
     "blackbox": false,
     "whitebox": true,
-    "_stars": 1096,
+    "_stars": 1097,
     "_updated": "2022-03-12T05:26:04Z",
     "_license": "MIT"
   },
